@@ -1,0 +1,42 @@
+.netflix-slider {
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  gap: 1rem;
+  
+
+  scrollbar-width: none; 
+  -ms-overflow-style: none;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+}
+
+.netflix-slider::-webkit-scrollbar {
+  display: none; 
+}
+
+.person-card {
+  scroll-snap-align: start;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  font-size: 2rem;
+  width: 45px;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.left-btn { left: -10px; }
+.right-btn { right: -10px; }
